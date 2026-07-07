@@ -1,0 +1,164 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:#0b3d4f;
+    position:relative;
+}
+
+/* Background Ocean */
+
+.background-wave{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1600");
+    background-size:cover;
+    background-position:center;
+    filter:blur(5px);
+    transform:scale(1.1);
+}
+
+/* Card */
+
+.error-card{
+    position:relative;
+    width:900px;
+    height:500px;
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 25px 60px rgba(0,0,0,.4);
+    z-index:10;
+    animation:floatCard 4s ease-in-out infinite;
+}
+
+.logo{
+    position:absolute;
+    top:25px;
+    left:30px;
+    color:#fff;
+    font-size:26px;
+    font-weight:700;
+    z-index:5;
+}
+
+/* Wave Area */
+
+.wave-container{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:55%;
+    overflow:hidden;
+}
+
+.wave{
+    position:absolute;
+    width:200%;
+    height:100%;
+}
+
+.wave1{
+    background:
+    radial-gradient(circle at 50% 50%,
+    rgba(255,255,255,.95) 10%,
+    transparent 12%),
+    linear-gradient(#39c7d6,#1e8aa0);
+    animation:waveMove 10s linear infinite;
+}
+
+.wave2{
+    opacity:.6;
+    background:
+    radial-gradient(circle at 50% 50%,
+    rgba(255,255,255,.8) 10%,
+    transparent 12%),
+    linear-gradient(#48d5df,#2ba2b3);
+    animation:waveMove 15s linear infinite reverse;
+}
+
+/* Content */
+
+.content{
+    position:absolute;
+    bottom:50px;
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+}
+
+.content h1{
+    font-size:180px;
+    color:#d89555;
+    line-height:1;
+    font-weight:800;
+}
+
+.content p{
+    margin-top:10px;
+    font-size:20px;
+    color:#555;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 35px;
+    background:#6b4a32;
+    color:#fff;
+    text-decoration:none;
+    border-radius:6px;
+    transition:.4s;
+}
+
+.btn:hover{
+    background:#3f2a1d;
+    transform:translateY(-4px);
+}
+
+/* Animations */
+
+@keyframes waveMove{
+    from{
+        transform:translateX(0);
+    }
+    to{
+        transform:translateX(-50%);
+    }
+}
+
+@keyframes floatCard{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-12px);
+    }
+}
+
+@media(max-width:900px){
+
+    .error-card{
+        width:95%;
+        height:450px;
+    }
+
+    .content h1{
+        font-size:120px;
+    }
+
+    .content p{
+        font-size:16px;
+    }
+}

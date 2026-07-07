@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Travel Dashboard</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-earth-americas"></i>
+        <span>Wanderlust</span>
+    </div>
+
+    <ul>
+
+        <li class="active" data-target="home">
+            <i class="fa-solid fa-house"></i>
+            <span>Dashboard</span>
+        </li>
+
+        <li data-target="bookings">
+            <i class="fa-solid fa-plane"></i>
+            <span>Bookings</span>
+        </li>
+
+        <li data-target="destinations">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Destinations</span>
+        </li>
+
+        <li data-target="gallery">
+            <i class="fa-solid fa-image"></i>
+            <span>Gallery</span>
+        </li>
+
+        <li data-target="reviews">
+            <i class="fa-solid fa-star"></i>
+            <span>Reviews</span>
+        </li>
+
+        <li data-target="settings">
+            <i class="fa-solid fa-gear"></i>
+            <span>Settings</span>
+        </li>
+
+    </ul>
+<button id="logoutBtn" onclick="window.location.href='index.html'">
+    <i class="fa-solid fa-right-from-bracket"></i>
+    Logout
+</button>
+
+</div>
+
+<div class="main-content">
+<section id="home" class="content-section active">
+
+    <h1>Travel Dashboard</h1>
+
+    <div class="cards">
+
+        <div class="card">
+            <h2>125</h2>
+            <p>Total Tours</p>
+        </div>
+
+        <div class="card">
+            <h2>540</h2>
+            <p>Bookings</p>
+        </div>
+
+        <div class="card">
+            <h2>4.9</h2>
+            <p>Customer Rating</p>
+        </div>
+
+        <div class="card">
+            <h2>85+</h2>
+            <p>Destinations</p>
+        </div>
+
+    </div>
+
+    <div class="welcome-box">
+        <h2>Welcome Back Traveler 👋</h2>
+        <p>
+            Manage your tours, bookings, destinations and customer reviews
+            from one place. Explore the latest travel opportunities and
+            monitor your business growth.
+        </p>
+    </div>
+
+</section>
+
+<!-- BOOKINGS -->
+
+<section id="bookings" class="content-section">
+
+    <h1>Recent Bookings</h1>
+
+    <div class="table-container">
+
+        <table>
+
+            <tr>
+                <th>Name</th>
+                <th>Destination</th>
+                <th>Date</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>John Smith</td>
+                <td>Dubai</td>
+                <td>12 Aug 2026</td>
+                <td><span class="status confirmed">Confirmed</span></td>
+            </tr>
+
+            <tr>
+                <td>Emma Watson</td>
+                <td>Maldives</td>
+                <td>18 Aug 2026</td>
+                <td><span class="status pending">Pending</span></td>
+            </tr>
+
+            <tr>
+                <td>David Miller</td>
+                <td>Paris</td>
+                <td>25 Aug 2026</td>
+                <td><span class="status confirmed">Confirmed</span></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- DESTINATIONS -->
+
+<section id="destinations" class="content-section">
+
+    <h1>Popular Destinations</h1>
+
+    <div class="destination-grid">
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800">
+            <h3>Paris</h3>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800">
+            <h3>Dubai</h3>
+        </div>
+
+        <div class="destination-card">
+            <img src="https://images.unsplash.com/photo-1573843981267-be1999ff37cd?w=800">
+            <h3>Maldives</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section id="gallery" class="content-section">
+
+    <h1>Travel Gallery</h1>
+
+    <div class="gallery-grid">
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800">
+        <img src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?w=800">
+        <img src="https://images.unsplash.com/photo-1503220317375-aaad61436b1b?w=800">
+        <img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98?w=800">
+
+    </div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section id="reviews" class="content-section">
+
+    <h1>Customer Reviews</h1>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>Amazing travel experience. Everything was perfect.</p>
+            <span>- John Smith</span>
+        </div>
+
+        <div class="review-card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>Professional team and excellent customer support.</p>
+            <span>- Emma Watson</span>
+        </div>
+
+        <div class="review-card">
+            <h3>⭐⭐⭐⭐⭐</h3>
+            <p>Highly recommended for family vacations.</p>
+            <span>- David Miller</span>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SETTINGS -->
+
+<section id="settings" class="content-section">
+
+    <h1>Account Settings</h1>
+
+    <div class="settings-box">
+
+        <input type="text" placeholder="Full Name">
+
+        <input type="email" placeholder="Email Address">
+
+        <input type="password" placeholder="New Password">
+
+        <button>Save Changes</button>
+
+    </div>
+
+</section>
+
+<script src="dashboard.js"></script>
+
+</body>
+</html>

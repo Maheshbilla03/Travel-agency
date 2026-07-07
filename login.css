@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.65)),
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1600");
+    background-size:cover;
+    background-position:center;
+}
+
+.container{
+    width:420px;
+    padding:40px;
+    border-radius:25px;
+    backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.08);
+    border:1px solid rgba(255,255,255,.15);
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+.form-box{
+    display:none;
+}
+
+.form-box.active{
+    display:block;
+    animation:fade .5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.icon{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.icon i{
+    font-size:60px;
+    color:#00d4ff;
+}
+
+h2{
+    text-align:center;
+    color:#fff;
+    margin-bottom:25px;
+}
+
+.input-box{
+    position:relative;
+    margin-bottom:18px;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px 45px;
+    border:none;
+    outline:none;
+    border-radius:50px;
+    background:rgba(255,255,255,.1);
+    color:#fff;
+}
+
+.input-box i{
+    position:absolute;
+    left:18px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#00d4ff;
+}
+
+input::placeholder{
+    color:#ddd;
+}
+
+.forgot-password{
+    display:block;
+    text-align:right;
+    margin-bottom:20px;
+    color:#00d4ff;
+    text-decoration:none;
+}
+
+.btn{
+    width:100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    text-decoration:none;
+    padding:15px;
+    border-radius:50px;
+    background:linear-gradient(135deg,#00d4ff,#0099ff);
+    color:#fff;
+    font-weight:600;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+p{
+    text-align:center;
+    margin-top:20px;
+    color:#fff;
+}
+
+p a{
+    color:#00d4ff;
+    text-decoration:none;
+}
